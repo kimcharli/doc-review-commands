@@ -33,6 +33,10 @@ shows a gap. No evidence, no change.
   `~/Projects`); a URL with no checkout is "not searched". If the list is
   missing, search those folders for an `AGENTS.md` with a `## Skill bindings`
   section and create it at step 7.
+- **Argument repos.** The user can pass more project repos as arguments
+  (local paths), for example private or internal repos. Review them like
+  listed repos, but never write their name, URL or path, or the names of
+  their repo-local skills, in any `<skills repo>` file.
 - **Repo-local skills.** Also review every `.agents/skills/*/SKILL.md` in
   each project repo. Edit and commit it in that repo, not in `<skills repo>`.
 
@@ -119,14 +123,14 @@ the user approved "all".
 
 ## 7. Record
 
-Update `docs/skill-consumers.md` if a repo or a binding table was added or
-removed. Append to the skills repo's `docs/skill-reviews.md`:
+Update `docs/skill-consumers.md` if a listed repo or a binding table was
+added or removed. Never add an argument repo. Append to the skills repo's `docs/skill-reviews.md`:
 
 ```markdown
 ## <YYYY-MM-DD>
 
 - Skills: <names>
-- Repos searched: <paths>
+- Repos searched: <listed repo URLs>, plus <N> argument repos (not named)
 - Since: <date>
 - Changed: <#row: one line each>
 - Rejected or deferred: <#row: reason>

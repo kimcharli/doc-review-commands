@@ -5,11 +5,17 @@ All notable changes to doc-review-commands will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [ck 1.14.1] - 2026-12-21
+
+### Changed
+
+- **skill-review**: private or internal project repos are passed as arguments. Their names, URLs, paths and repo-local skill names are never written to `docs/skill-consumers.md`, `docs/skill-reviews.md` or any other file in the skills repo; the review log counts them only.
+
 ## [ck 1.14.0] - 2026-12-21
 
 ### Added
 
-- **skill-review**: reviews repo-local skills (`.agents/skills/*/SKILL.md`) in each project repo, and edits them in that repo. `docs/skill-consumers.md` lists such repos as `repo-local: <skill>`; first entry `ckim-okf` (`okf-source-intake`).
+- **skill-review**: reviews repo-local skills (`.agents/skills/*/SKILL.md`) in each project repo, and edits them in that repo.
 
 ## [ck 1.13.0] - 2026-12-14
 
