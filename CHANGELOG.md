@@ -5,6 +5,12 @@ All notable changes to doc-review-commands will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [ck 1.15.0] - 2026-12-21
+
+### Changed
+
+- **skill-review**: classify skill ownership before edits, route corrections to their maintainers, and require approval, licensing, pinned provenance and patch review for third-party imports and updates. A review log without dated entries now uses the first-review fallback.
+
 ## [ck 1.14.1] - 2026-12-21
 
 ### Changed

@@ -201,6 +201,7 @@ ______________________________________________________________________
 
 - [Lessons Learned](docs/lessons-learned.md) — non-obvious findings, gotchas, decisions
 - [Skill consumers](docs/skill-consumers.md) — repos that bind ck skills, read by skill-review
+- [Skill maintenance](specs/design.md#decision-5-maintain-skills-at-their-source) — [correction routing](docs/lessons-learned.md#skill-corrections) and [third-party imports and updates](plugins/ck/skills/skill-review/SKILL.md#third-party-imports-and-updates)
 - [Troubleshooting](docs/troubleshooting.md) — install failures and fixes
 
 ______________________________________________________________________

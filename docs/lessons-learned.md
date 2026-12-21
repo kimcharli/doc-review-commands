@@ -215,10 +215,13 @@ ______________________________________________________________________
 
 ## Skill corrections
 
-One line per correction the user made to a skill's output that applies to
-any repo. A fact true for one repo goes in that repo's `## Skill bindings`
-rows instead. Add the line in a commit (a PR if you do not own this repo).
-An install that is not a git checkout opens an issue labelled
+Use this log for approved, reusable corrections to owned or vendored skills
+and sanitized lessons that apply across projects. Keep project-specific
+changes in that project's skill, instructions or bindings. For unmodified
+third-party skills, propose a fix upstream instead. See [Decision 5](../specs/design.md#decision-5-maintain-skills-at-their-source).
+
+Add the line in a commit (a PR if you do not own this repo).
+For a shared correction without a checkout, open an issue labelled
 `skill-correction` on this repo instead. Before you commit the line or open
 the issue, show the user the exact text and where it goes, and wait for an
 OK. Do not put a hostname, an address, a person, a customer, a private repo or repo-local skill name, a config line or
