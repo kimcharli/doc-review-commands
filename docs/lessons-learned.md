@@ -227,3 +227,5 @@ after its last run and the open issues, and changes a skill when the same
 correction shows up 2 or more times. Reviewed lines stay.
 
 Form: `- YYYY-MM-DD | <skill> | <repo> | <what was corrected> | <commit or file>`
+
+- 2026-12-21 | okf-source-intake | ckim-okf | gitleaks pre-commit hook scans staged content only (`--staged`): `git add -N` then `pre-commit run` scans nothing; stage real content to test the hook | ckim-okf 6b460d7
