@@ -33,6 +33,8 @@ shows a gap. No evidence, no change.
   `~/Projects`); a URL with no checkout is "not searched". If the list is
   missing, search those folders for an `AGENTS.md` with a `## Skill bindings`
   section and create it at step 7.
+- **Repo-local skills.** Also review every `.agents/skills/*/SKILL.md` in
+  each project repo. Edit and commit it in that repo, not in `<skills repo>`.
 
 ## 2. Evidence (read only)
 
