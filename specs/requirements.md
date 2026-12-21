@@ -1,7 +1,7 @@
 # Requirements
 
 > **Status**: APPROVED
-> **Last updated**: 2026-11-03
+> **Last updated**: 2026-12-21
 
 ______________________________________________________________________
 
@@ -50,6 +50,17 @@ AI CLI agents like Claude Code, Gemini CLI, and GitHub Copilot CLI are powerful 
 - [ ] An installed skill works with no reference to the repo checkout: scripts and templates resolve from the skill's own directory.
 - [x] Hardcoded `~/.claude` references in `.md`, `.json`, and `SKILL.md` are patched during installation.
 - [x] Uninstallation scripts correctly locate and remove skills from dynamic paths.
+
+### Story 3: Skill maintenance
+
+**As a** maintainer
+**I want to** identify the authoritative source before correcting a skill
+**So that** an update cannot silently discard a fix or publish private project details.
+
+**Acceptance Criteria:**
+
+- [x] Reviews identify the maintainer and edit target, or report an unknown origin without editing.
+- [x] Shared corrections stay separate from project-specific details. Third-party changes require explicit approval, redistribution rights, pinned provenance and a record of local changes.
 
 ## Constraints & Assumptions
 

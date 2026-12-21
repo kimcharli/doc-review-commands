@@ -2,7 +2,7 @@
 
 > **Status**: APPROVED
 > **Requires**: `specs/requirements.md` APPROVED
-> **Last updated**: 2026-11-03
+> **Last updated**: 2026-12-21
 
 ______________________________________________________________________
 
@@ -54,6 +54,14 @@ The project is structured as a mono-repo of individual skill packages. Each skil
   - A skill directory is self-contained. Scripts and templates resolve from the skill's own directory, never from a repo-relative path.
 - **Alternatives rejected**: a whole-directory symlink `~/.claude/skills -> ~/.agents/skills` (breaks when `~/.claude/skills` already holds other skills); marketplace as the Claude channel (keeps two install paths per tool); dropping the marketplace (breaks existing users); always symlink (installed skills break when the checkout moves or is on a broken branch).
 - **Confirmed by**: the user, 2026-11-03. Nothing is reinstalled until the task is done.
+
+### Decision 5: Maintain skills at their source
+
+- **Context**: Installed copies can be overwritten. A Git checkout alone does not establish who owns a skill.
+- **Decision**: Use `ck-skills` for owned skills, approved third-party customizations and sanitized cross-project corrections. Keep project skills and bindings in their project. Keep `skill-correction` as an issue label and log workflow, not a separate skill.
+- **Third-party skills**: Prefer upstream contributions. Only vendor a selected skill when a reusable change warrants ongoing maintenance and its license permits redistribution. Keep the pinned source, license, notices and local changes together under `plugins/upstream/skills/<name>/`. Follow the [skill review procedure](../plugins/ck/skills/skill-review/SKILL.md) for imports and updates.
+- **Alternatives rejected**: Patching installs loses fixes on upgrade. Nested clones and bulk imports obscure ownership or add maintenance without a specific need. Decision 4 still governs installation, including per-skill development links.
+- **Confirmed by**: the user, 2026-12-21. No third-party import or change to installed links is authorized by this decision alone.
 
 ## Testing Strategy
 
